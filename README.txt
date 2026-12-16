@@ -1,0 +1,1 @@
+Conch Airways fictional airline website. Open index.html or publish the folder with GitHub Pages. Flight search results, aircraft assignments, schedules, seat counts and fares are randomly generated demo data only. No real bookings or payments are processed. Fleet figures reflect the current proposed 347-aircraft plan.
